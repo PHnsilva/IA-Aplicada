@@ -1,3 +1,4 @@
+<!-- repoatlas:generated-collection:start -->
 # 🤖 IA Aplicada
 
 Projetos públicos organizados por finalidade e participação.
@@ -31,3 +32,4 @@ Agente de busca com filtros e ordenação conforme o pedido.
 ### 🧑‍💻 [SlothEngineer](https://github.com/PHnsilva/SlothEngineer) [![PHnsilva/SlothEngineer](https://img.shields.io/badge/GitHub-PHnsilva%2FSlothEngineer-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PHnsilva/SlothEngineer) · 👤 Individual
 
 Agente especializado em engenharia de software, com foco principal em DevOps.
+<!-- repoatlas:generated-collection:end -->
