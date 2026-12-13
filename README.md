@@ -7,7 +7,7 @@ Projetos públicos organizados por finalidade e participação.
 
 ### ✨ [Sofiee](https://github.com/PHnsilva/Sofiee) [![PHnsilva/Sofiee](https://img.shields.io/badge/GitHub-PHnsilva%2FSofiee-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PHnsilva/Sofiee) · 👤 Individual
 
-Assistente pessoal por texto e voz, com ações em dispositivos e aplicações.
+Planejado: assistente pessoal para conversas por texto e voz e controle de dispositivos e aplicações.
 
 ## 🧠 Agentes de capacidades gerais
 
